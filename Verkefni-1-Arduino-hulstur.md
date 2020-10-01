@@ -8,4 +8,3 @@ helstu atriðin voru að: tölvan myndi passa í kassan, það sé aðgengi að 
 ég notaði tinkercad til að hanna kassan og notaði skífumál og modelið í tinkercad til að fá réttu mælingarnar
 
 ## myndir af mælingum
-![](file:///C:/Users/andri/OneDrive/Pictures/arduino%20hulstur.PNG)
