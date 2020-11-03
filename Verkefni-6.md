@@ -9,8 +9,8 @@ minni gírin er 12 tanna og stærri 24 tanna
 gírarnir eru að toga í gegnum 4 tallíur sem lætur mótorin geta lyft yfir 1kg
 
 # myndir
-## mynd af gírunum og tallíunum úr inkscape
+### mynd af gírunum og tallíunum úr inkscape
 ![tannhjól og tallíur](https://user-images.githubusercontent.com/70175486/97976867-3336f500-1dc3-11eb-9369-c2b05d7ed06f.PNG)
-## mynd af útreikningum
+### mynd af útreikningum
 ![20201103_104917](https://user-images.githubusercontent.com/70175486/97976997-64172a00-1dc3-11eb-99f8-647efd963735.jpg)
 
