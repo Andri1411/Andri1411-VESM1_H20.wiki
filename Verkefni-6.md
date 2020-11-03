@@ -1,2 +1,11 @@
 ## lýsing
 Ég reyknaði út hlutföllinn sem ég þyrfti fyrir tannhjólin og tallíurnar miðað við [mótorinn](https://www.arduino.cc/documents/datasheets/DCmotor.PDF) sem ég var með
+
+## Hlutföllin
+ég er með hlutföllin 1:2+1:2 eða samanlagt 1:4
+minni gírin er 12 tanna og stærri 24 tanna
+
+## tallíurnar
+gírarnir eru að toga í gegnum 4 tallíur sem lætur mótorin geta lyft yfir 1kg
+
+
